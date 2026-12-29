@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="VoicemeeterTimerPatch/VoicemeeterTimerPatch.vcxproj" Id="3a0c4f7e-fd98-452d-8a98-c3060b868973" />
+</Solution>
